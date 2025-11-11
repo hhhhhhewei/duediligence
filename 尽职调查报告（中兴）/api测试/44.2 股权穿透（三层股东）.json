@@ -1,0 +1,224 @@
+{
+    "status": "200",
+    "message": "操作成功",
+    "sign": "f5871bc86e3541cd8931f27b0f63fc59",
+    "data": {
+      "equity_structure": {
+        "eid": "2c1ae58d-6772-41e0-854e-855b9f77efae",
+        "name": "成都成电光信科技股份有限公司",
+        "short_name": "成电光信科技",
+        "level": "0",
+        "children": [
+          {
+            "eid": "90fe3383f8333a3190a0fda5f4ecd621",
+            "name": "邱昆",
+            "type": "P",
+            "short_name": "邱昆",
+            "amount": "1087.843万股",
+            "percent": "17.06%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "25c3c3b454fc09ee08a5a8ad23e675b2",
+            "name": "解军",
+            "type": "P",
+            "short_name": "解军",
+            "amount": "716.4459万股",
+            "percent": "11.24%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "05765a440552db50078932e7ce2a2b05",
+            "name": "付美",
+            "type": "P",
+            "short_name": "付美",
+            "amount": "669.626万股",
+            "percent": "10.50%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "0ca5ab0ae0e968453ade67af56b5c465",
+            "name": "鲍永明",
+            "type": "P",
+            "short_name": "鲍永明",
+            "amount": "338.75万股",
+            "percent": "5.31%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "54c2f281ebeda7db0eb6b44619198094",
+            "name": "付彬",
+            "type": "P",
+            "short_name": "付彬",
+            "amount": "177.707万股",
+            "percent": "2.79%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "b1fdc7468ed82c9fa6f53bbc5f085ebd",
+            "name": "胡钢",
+            "type": "P",
+            "short_name": "胡钢",
+            "amount": "169.7651万股",
+            "percent": "2.66%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "bb8d54c8a22bc33453ab4babb20d5a81",
+            "name": "张传亮",
+            "type": "P",
+            "short_name": "张传亮",
+            "amount": "127.672万股",
+            "percent": "2.00%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "996a6b26f81bd7a7cf86bcde4c149d9c",
+            "name": "付丽",
+            "type": "P",
+            "short_name": "付丽",
+            "amount": "80.8758万股",
+            "percent": "1.27%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "27dde544740584cf1e4f52eeec236359",
+            "name": "王继岷",
+            "type": "P",
+            "short_name": "王继岷",
+            "amount": "63.5万股",
+            "percent": "1.00%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "bd93ad6be50efe3ed6971e7e38bd20b5",
+            "name": "邱红",
+            "type": "P",
+            "short_name": "邱红",
+            "amount": "59.19万股",
+            "percent": "0.93%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "f0b42fb57b8853bcbd04d01c0ac16968",
+            "name": "凌晓",
+            "type": "P",
+            "short_name": "凌晓",
+            "amount": "55.8765万股",
+            "percent": "0.88%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "dbef43d5b17e273d1f4bc6aba7b80aa3",
+            "name": "中国银河证券股份有限公司客户信用交易担保证券账户",
+            "type": "UE",
+            "short_name": "中国银河证券股份有限公司客户信用交易担保证券账户",
+            "amount": "31.4961万股",
+            "percent": "0.49%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "62e0cafb1907bd765d23f70fba2613c7",
+            "name": "毛昱嘉",
+            "type": "P",
+            "short_name": "毛昱嘉",
+            "amount": "29.9084万股",
+            "percent": "0.47%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "7bf7418304468ce2498336aa19894222",
+            "name": "孙林茂",
+            "type": "P",
+            "short_name": "孙林茂",
+            "amount": "29.2万股",
+            "percent": "0.46%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "bb40f887559bce8a9ce00f8f1f8e176f",
+            "name": "陈毓斌",
+            "type": "P",
+            "short_name": "陈毓斌",
+            "amount": "27.011万股",
+            "percent": "0.42%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "eb8ac4e88584153871eba32010f7d583",
+            "name": "许渤",
+            "type": "P",
+            "short_name": "许渤",
+            "amount": "25.1662万股",
+            "percent": "0.39%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          },
+          {
+            "eid": "1da2f398beed08afc78915a3032ccd58",
+            "name": "华泰证券股份有限公司客户信用交易担保证券账户",
+            "type": "UE",
+            "short_name": "华泰证券股份有限公司客户信用交易担保证券账户",
+            "amount": "19.0846万股",
+            "percent": "0.30%",
+            "sh_type": "十大股东",
+            "level": "1",
+            "children": [],
+            "count": 0
+          }
+        ],
+        "count": 17
+      },
+      "actual_controller": {
+        "name": "邱昆",
+        "percent": "17.06%"
+      }
+    }
+  }
