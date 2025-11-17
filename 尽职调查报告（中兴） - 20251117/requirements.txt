@@ -1,0 +1,14 @@
+Flask
+Flask-Login
+Flask-SQLAlchemy
+SQLAlchemy
+Werkzeug
+python-dotenv
+requests
+pandas
+python-docx
+docx2pdf
+matplotlib
+seaborn
+numpy
+openai

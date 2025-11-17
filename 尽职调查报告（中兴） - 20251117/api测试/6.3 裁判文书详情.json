@@ -1,0 +1,144 @@
+{
+    "total": 26,
+    "num": 1,
+    "lawsuit_details": [
+      {
+        "list_item": {
+          "id": "688018323aea85af18e103a2",
+          "type": "民事案件",
+          "title": "青岛某某通讯股份有限公司、郑州某某信息技术有限公司买卖合同纠纷民事一审民事裁定书",
+          "date": "2025-04-25",
+          "case_no": "（2025）鲁0202民初4222号",
+          "case_cause": "买卖合同纠纷",
+          "role": "申请人",
+          "disabled": "0",
+          "court": "青岛市市南区人民法院",
+          "case_type": "C0000",
+          "sub_amount": 18000,
+          "pub_date": "2025-06-25",
+          "verdict_type": "2"
+        },
+        "detail": {
+          "case_no": "（2025）鲁0202民初4222号",
+          "title": "青岛某某通讯股份有限公司、郑州某某信息技术有限公司买卖合同纠纷民事一审民事裁定书",
+          "content": "<a name='doc_head' class='lawsuit_tag'>文书首部</a><div style=\"TEXT-ALIGN: center;    \">山东省青岛市市南区人民法院</div><div style=\"TEXT-ALIGN: center;    \">民 事 裁 定 书</div><div id=\"1\" style=\"TEXT-ALIGN: right;     \">（2025）鲁0202民初4222号</div><div id=\"2\" style=\" TEXT-INDENT: 30pt;  \">申请人：青岛某某通讯股份有限公司，住所地青岛市市南区。</div><div style=\" TEXT-INDENT: 30pt;  \">法定代表人：曾某忆。</div><div style=\" TEXT-INDENT: 30pt;  \">被申请人：郑州某某信息技术有限公司，住所地郑州市金水区。</div><div style=\" TEXT-INDENT: 30pt;  \">法定代表人：段某锋。</div><a name='judicial_record' class='lawsuit_tag'>诉讼记录</a><div id=\"2\" style=\" TEXT-INDENT: 30pt;  \">申请人青岛某某通讯股份有限公司与被申请人郑州某某信息技术有限公司 买卖合同纠纷一案，申请人起诉时向本院提出财产保全的申请，请求查封被申请人郑州某某信息技术有限公司的银行存款18000元或其同等价值的其他财产，申请人以青岛某某通讯股份有限公司名下位于青岛市崂山区的一处房产为上述申请提供担保。</div><a name='doc_reason' class='lawsuit_tag'>本院认为</a><div id=\"2\" style=\" TEXT-INDENT: 30pt;  \">本院经审查认为，申请人青岛某某通讯股份有限公司的申请符合法律规定。依照《中华人民共和国民事诉讼法》第一百零三条、第一百零五条、第一百零六条，裁定如下：</div><a name='judge_result' class='lawsuit_tag'>判决结果</a><div style=\" TEXT-INDENT: 30pt;  \">一、冻结被申请人郑州某某信息技术有限公司的银行存款18000元或其同等价值的其他财产；</div><div id=\"2\" style=\" TEXT-INDENT: 30pt;  \">二、查封申请人青岛某某通讯股份有限公司名下位于青岛市崂山区的房产一处。</div><div style=\" TEXT-INDENT: 30pt;  \">本裁定书送达后立即执行。</div><div style=\" TEXT-INDENT: 30pt;  \">如不服本裁定，可以向本院申请复议一次。复议期间不停止裁定的执行。</div><a name='doc_tail' class='lawsuit_tag'>文书尾部</a><div style=\"TEXT-ALIGN: right;   \">审判员　　刘珊</div><div style=\"TEXT-ALIGN: right;   \">二〇二五年四月二十五日</div><div id=\"7\" style=\"TEXT-ALIGN: right;   \">书记员　　孙莹</div>",
+          "date": "2025-04-25",
+          "type": "民事案件",
+          "case_cause": "买卖合同纠纷",
+          "role": "-",
+          "disabled": "0",
+          "judgeresult": "一、冻结被申请人郑州某某信息技术有限公司的银行存款18000元或其同等价值的其他财产；\n二、查封申请人青岛某某通讯股份有限公司名下位于青岛市崂山区的房产一处。\n本裁定书送达后立即执行。\n如不服本裁定，可以向本院申请复议一次。复议期间不停止裁定的执行",
+          "url": "http://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=TXlXIkKEB6dAosjS7LijaAmrjvz1Ls9EDfn5FI591VhlznicWBC3C/j0ItMTKIKJk64GVdGrQ7ZANxZOBWy2bGZK4ZAMb8V2/H3V6085ESM=",
+          "pub_date": "2025-06-25",
+          "court": "青岛市市南区人民法院",
+          "court_code": "370202",
+          "court_level": "基层人民法院",
+          "relation": [
+            {
+              "represent": [
+                "曾某忆"
+              ],
+              "role": "申请人",
+              "leader": [],
+              "lawfirm": [],
+              "law_firm": [],
+              "name": "青岛某某通讯股份有限公司",
+              "lawer": []
+            },
+            {
+              "represent": [
+                "段某锋"
+              ],
+              "role": "被申请人",
+              "leader": [],
+              "lawfirm": [],
+              "law_firm": [],
+              "name": "郑州某某信息技术有限公司",
+              "lawer": []
+            }
+          ],
+          "sub_amount": 18000,
+          "case_status": "C0100",
+          "case_type": "C0000",
+          "related_companies": [
+            {
+              "item": "20b7e42f-1460-4dcd-bfb4-2fb130584500",
+              "trial_result": "99",
+              "clean_role": "申请人",
+              "role": "申请人",
+              "name": "青岛某某通讯股份有限公司",
+              "by": "ByName",
+              "type": "E"
+            },
+            {
+              "item": "ee02a720-0f51-45d2-a69b-f907281848ef",
+              "trial_result": "10",
+              "clean_role": "被申请人",
+              "role": "被申请人",
+              "name": "郑州某某信息技术有限公司",
+              "by": "ByName",
+              "type": "E"
+            }
+          ],
+          "judge_procedure": "民事一审",
+          "verdict_type": "2",
+          "litigant": "青岛某某通讯股份有限公司, 郑州某某信息技术有限公司",
+          "entities": [
+            {
+              "role": "审判员",
+              "name": "刘珊"
+            },
+            {
+              "role": "代表人",
+              "name": "段某锋"
+            },
+            {
+              "role": "书记员",
+              "name": "孙莹"
+            },
+            {
+              "role": "申请人",
+              "name": "青岛某某通讯股份有限公司"
+            },
+            {
+              "role": "被申请人",
+              "name": "郑州某某信息技术有限公司"
+            },
+            {
+              "role": "代表人",
+              "name": "曾某忆"
+            }
+          ],
+          "freezing_info": [
+            {
+              "freezing_amount": 18000,
+              "freezing_desc": "判决结果一、冻结被申请人郑州某某信息技术有限公司的银行存款18000元或其同等价值的其他财产\r\n二、冻结申请人青岛某某通讯股份有限公司名下位于青岛市崂山区的房产一处\r\n",            "freezing_targets_names": "郑州某某信息技术有限公司",
+              "freezing_targets_ids": "null",
+              "freezing_behavior": 1
+            }
+          ],
+          "related_relation": [
+            {
+              "lawfirm": "-",
+              "eid": "-",
+              "role": "申请人",
+              "lawfirm_eid": "-",
+              "name": "青岛某某通讯股份有限公司",
+              "lawer": "-"
+            },
+            {
+              "lawfirm": "-",
+              "eid": "-",
+              "role": "被申请人",
+              "lawfirm_eid": "-",
+              "name": "郑州某某信息技术有限公司",
+              "lawer": "-"
+            }
+          ]
+        }
+      }
+    ],
+    "success_count": 1,
+    "error_count": 0,
+    "has_more": true
+  }

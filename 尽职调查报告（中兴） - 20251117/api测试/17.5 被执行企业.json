@@ -1,0 +1,119 @@
+{
+    "status": "200",
+    "message": "操作成功",
+    "sign": "0805179e4fed40919cca6ac69838aca8",
+    "data": {
+      "total": 12,
+      "num": 12,
+      "items": [
+        {
+          "id": "68dc7ae9e9b52c8d95845853",
+          "case_number": "（2025）津0116执22433号",
+          "status": "-",
+          "court": "天津市滨海新区人民法院",
+          "case_date": "2025-09-29",
+          "amount": "25168740",
+          "disabled": "0"
+        },
+        {
+          "id": "68bb2c743159f2b1e2dd850c",
+          "case_number": "（2025）浙0783执7058号",
+          "status": "-",
+          "court": "东阳市人民法院",
+          "case_date": "2025-09-04",
+          "amount": "54395448",
+          "disabled": "0"
+        },
+        {
+          "id": "68b1f026fef44708c45d88b5",
+          "case_number": "（2025）豫1381执3774号",
+          "status": "-",
+          "court": "邓州市人民法院",
+          "case_date": "2025-08-28",
+          "amount": "911400",
+          "disabled": "0"
+        },
+        {
+          "id": "689d0e83e99fb4462b768549",
+          "case_number": "（2025）浙0502执4731号",
+          "status": "-",
+          "court": "湖州市吴兴区人民法院",
+          "case_date": "2025-08-12",
+          "amount": "4796050",
+          "disabled": "0"
+        },
+        {
+          "id": "68964c3b434c61c9f01e1edc",
+          "case_number": "（2025）苏0114执3133号",
+          "status": "-",
+          "court": "南京市雨花台区人民法院",
+          "case_date": "2025-08-07",
+          "amount": "53844072",
+          "disabled": "0"
+        },
+        {
+          "id": "6891067a6bf1d6301302052c",
+          "case_number": "（2025）苏1002执1805号",
+          "status": "-",
+          "court": "扬州市广陵区人民法院",
+          "case_date": "2025-08-04",
+          "amount": "5149855",
+          "disabled": "0"
+        },
+        {
+          "id": "686c3aafbf1f711a3cf03433",
+          "case_number": "（2025）苏01执1341号",
+          "status": "-",
+          "court": "江苏省南京市中级人民法院",
+          "case_date": "2025-07-07",
+          "amount": "636281150",
+          "disabled": "0"
+        },
+        {
+          "id": "67e1bf1660dd5e373f84b3f5",
+          "case_number": "（2025）苏0205执617号",
+          "status": "1",
+          "court": "无锡市锡山区人民法院",
+          "case_date": "2025-03-24",
+          "amount": "161197424",
+          "disabled": "1"
+        },
+        {
+          "id": "67bf6a83ff04392e2c306642",
+          "case_number": "（2025）苏0205执284号",
+          "status": "1",
+          "court": "无锡市锡山区人民法院",
+          "case_date": "2025-02-26",
+          "amount": "1016476",
+          "disabled": "1"
+        },
+        {
+          "id": "6792a1c4eb270301c5e6ac28",
+          "case_number": "（2025）苏0205执142号",
+          "status": "1",
+          "court": "无锡市锡山区人民法院",
+          "case_date": "2025-01-23",
+          "amount": "70000000",
+          "disabled": "1"
+        },
+        {
+          "id": "676da75f17cbc6b6d53ee288",
+          "case_number": "（2024）苏02执1300号",
+          "status": "1",
+          "court": "江苏省无锡市中级人民法院",
+          "case_date": "2024-12-26",
+          "amount": "106048232",
+          "disabled": "1"
+        },
+        {
+          "id": "5cb709d4ebf551b80b00c9a8",
+          "case_number": "（2009）扬执字第01468号",
+          "status": "1",
+          "court": "扬中市人民法院",
+          "case_date": "2009-11-20",
+          "amount": "290888",
+          "disabled": "1"
+        }
+      ]
+    }
+  }
